@@ -2,11 +2,11 @@ import { useState } from "react";
 import useFetch from "../useFetch";
 const Hotels = () =>{
     const[deleteMessage,setDeleteMessage]=useState(" ")
-    const{data,error,loading}=useFetch("http://localhost:3000/hotels")
+    const{data,error,loading}=useFetch("https://backend-4-2-classwork1.vercel.app/hotels")
     // console.log(data)
     const handleDelete=async(hotelId)=>{
         try {
-            const response = await fetch(`http://localhost:3000/hotels/${hotelId}`,{method:"DELETE"});
+            const response = await fetch(`https://backend-4-2-classwork1.vercel.app/hotels/${hotelId}`,{method:"DELETE"});
             if(!response.ok){
                 throw "Failed to delete hotel"
             }

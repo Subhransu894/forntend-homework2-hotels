@@ -1,6 +1,6 @@
 import useFetch from "../useFetch";
 const HotelByTitle =({hotelName})=>{
-    const{data,error,loading}=useFetch(`http://localhost:3000/hotels/${hotelName}`);
+    const{data,error,loading}=useFetch(`https://backend-4-2-classwork1.vercel.app/hotels/${hotelName}`);
     console.log(data);
     return(
         <>

@@ -29,7 +29,7 @@ const AddHotelForm = ()=>{
     const handleForm = async(eve)=>{
         eve.preventDefault();
         try {
-            const response = await fetch("http://localhost:3000/hotels",
+            const response = await fetch("https://backend-4-2-classwork1.vercel.app/hotels",
                 {
                     method:"POST",
                     headers:{
